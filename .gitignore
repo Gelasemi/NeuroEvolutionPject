@@ -1,0 +1,36 @@
+# Environnements Python
+venv/
+.venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environnements et configurations locales
+.env
+.env.*
+.vscode/*
+!.vscode/settings.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Fichiers temporaires
+*.tmp
+*.bak
+
+# Configuration locale de VS Code
+.vscode/
+
+# Configuration locale de VS Code
+.vscode/

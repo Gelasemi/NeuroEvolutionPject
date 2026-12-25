@@ -1,0 +1,13 @@
+variant,dataset,method,run,seed,budget,evaluations,test_accuracy,best_validation_loss,accuracy_at_best_loss,runtime_seconds,best_parameters
+A,iris,de,1,100,36,36,0.43333333333333335,1.2291743674559512,0.4,0.0058,null
+A,iris,de,2,101,36,36,0.5666666666666667,1.3653221246373626,0.6,0.0059,null
+A,iris,cmaes,1,100,36,36,0.7,0.5089172973783328,0.8,0.0169,null
+A,iris,cmaes,2,101,36,36,0.8666666666666667,0.8754828924634598,0.6333333333333333,0.0151,null
+A,iris,adam,1,100,36,36,0.6,0.9645301300606275,0.6,0.3221,null
+A,iris,adam,2,101,36,36,0.2,1.4471483151099,0.2,0.27,null
+B,finance,ga,1,100,12,12,0.9166666666666666,0.23599506847700308,0.9133333333333333,4.2699,"{""hidden_layer_sizes"": [38, 64], ""learning_rate_init"": 0.020562112417783718, ""activation"": ""tanh"", ""alpha"": 0.09788090421884635}"
+B,finance,ga,2,101,12,12,0.92,0.21776010008345892,0.93,6.3523,"{""hidden_layer_sizes"": [40, 30, 28], ""learning_rate_init"": 0.009034810717768706, ""activation"": ""tanh"", ""alpha"": 0.0010723082136330764}"
+B,finance,pso,1,100,12,12,0.9166666666666666,0.23599506847700308,0.9133333333333333,4.618,"{""hidden_layer_sizes"": [38, 64], ""learning_rate_init"": 0.020562112417783718, ""activation"": ""tanh"", ""alpha"": 0.09788090421884635}"
+B,finance,pso,2,101,12,12,0.92,0.21776010008345892,0.93,7.5347,"{""hidden_layer_sizes"": [40, 30, 28], ""learning_rate_init"": 0.009034810717768706, ""activation"": ""tanh"", ""alpha"": 0.0010723082136330764}"
+B,finance,random,1,100,12,12,0.9166666666666666,0.23599506847700308,0.9133333333333333,4.6536,"{""hidden_layer_sizes"": [38, 64], ""learning_rate_init"": 0.020562112417783718, ""activation"": ""tanh"", ""alpha"": 0.09788090421884635}"
+B,finance,random,2,101,12,12,0.92,0.21776010008345892,0.93,6.3486,"{""hidden_layer_sizes"": [40, 30, 28], ""learning_rate_init"": 0.009034810717768706, ""activation"": ""tanh"", ""alpha"": 0.0010723082136330764}"
